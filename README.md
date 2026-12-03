@@ -1,5 +1,8 @@
 # Guesspy
 
+> [!IMPORTANT]
+> **This repository is archived.** Guesspy has grown into [Cotufah](https://github.com/MrRoiz/cotufah), an expanded project that carries Guesspy forward and keeps adding more. Head over there for the latest version.
+
 A social deduction party game built with Next.js where players try to identify the spy (or spies) among them. Guesspy provides a fun, interactive experience for groups of friends.
 
 ## How to Play
@@ -76,10 +79,7 @@ Players have **2 minutes** to:
 
 ## Contributing
 
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest new features
-- Submit pull requests
+This repository is read-only. Bug reports, feature ideas and pull requests are welcome in [Cotufah](https://github.com/MrRoiz/cotufah).
 
 ---
 
